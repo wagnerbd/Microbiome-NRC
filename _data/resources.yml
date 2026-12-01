@@ -1,52 +1,99 @@
 # Add one entry per resource. See README.md for instructions.
-- title: Transcriptomic and functional responses of the cystic fibrosis airway epithelium to CFTR modulator therapy
+# Fields: title, type, year, authors, journal, doi
+# Put text values in double quotes. Write the DOI without "https://doi.org/".
+
+- title: "Transcriptomic and functional responses of the cystic fibrosis airway epithelium to CFTR modulator therapy"
   type: Publication
   year: 2025
-  file: /assets/Vlader 2025.pdf
-- title: 'Phage therapy with nebulized cocktail BX004-A for chronic Pseudomonas aeruginosa infections in cystic
-    fibrosis: a randomized first-in-human trial'
+  authors: "Vladar EK, Gillen AE, Yadav S, et al."
+  journal: "JCI Insight"
+  doi: "10.1172/jci.insight.196018"
+  file: /assets/docs/Vladar 2025.pdf
+
+- title: "Phage therapy with nebulized cocktail BX004-A for chronic Pseudomonas aeruginosa infections in cystic fibrosis: a randomized first-in-human trial"
   type: Publication
   year: 2025
-  file: /assets/Weiner 2025.pdf
-- title: Detection and identification of fungi in the lower airway of children with and without cystic fibrosis
+  authors: "Weiner I, Kahan-Hanum M, Buchstab N, et al."
+  journal: "Nature Communications"
+  doi: "10.1038/s41467-025-60598-4"
+  file: /assets/docs/Weiner 2025.pdf
+
+- title: "Detection and identification of fungi in the lower airway of children with and without cystic fibrosis"
   type: Publication
   year: 2023
+  authors: "O'Connor JB, Wagner BD, Harris JK, et al."
+  journal: "Frontiers in Microbiology"
+  doi: "10.3389/fmicb.2023.1119703"
   file: /assets/docs/O'Connor_Fungi in CF Airway_2023.pdf
-- title: Integrating airway microbiome and blood proteomics data to identify multi-omic networks associated with
-    response to pulmonary infection
+
+- title: "Integrating airway microbiome and blood proteomics data to identify multi-omic networks associated with response to pulmonary infection"
   type: Publication
   year: 2023
+  authors: "Graham BIM, Harris JK, Zemanick ET, et al."
+  journal: "Microbe"
+  doi: "10.1016/j.microb.2023.100023"
   file: /assets/docs/Brenton multi-omic.pdf
-- title: Upper airway microbiota development in infants with cystic fibrosis diagnosed by newborn screen
+
+- title: "Upper airway microbiota development in infants with cystic fibrosis diagnosed by newborn screen"
   type: Publication
   year: 2023
+  authors: "Harris JK, Wagner BD, Robertson CE, et al."
+  journal: "Journal of Cystic Fibrosis"
+  doi: "10.1016/j.jcf.2023.04.017"
   file: /assets/docs/BONUS.pdf
-- title: Network Analysis to Identify Multi-Omic Correlations in the Lower Airways of Children With Cystic Fibrosis
+
+- title: "Network Analysis to Identify Multi-Omic Correlations in the Lower Airways of Children With Cystic Fibrosis"
   type: Publication
   year: 2022
+  authors: "O'Connor JB, Mottlowitz M, Kruk ME, et al."
+  journal: "Frontiers in Cellular and Infection Microbiology"
+  doi: "10.3389/fcimb.2022.805170"
   file: /assets/docs/OConnor_Network Analysis of Microbiome_Frontiers_2022.pdf
-- title: Divergence of bacterial communities in the lower airways of CF patients in early childhood
+
+- title: "Divergence of bacterial communities in the lower airways of CF patients in early childhood"
   type: Publication
   year: 2021
+  authors: "O'Connor JB, Mottlowitz MM, Wagner BD, et al."
+  journal: "PLOS ONE"
+  doi: "10.1371/journal.pone.0257838"
   file: /assets/docs/journal.pone.0257838.pdf
-- title: Modified PCR protocol to increase sensitivity for determination of bacterial community composition
+
+- title: "Modified PCR protocol to increase sensitivity for determination of bacterial community composition"
   type: Publication
   year: 2021
+  authors: "Williamson KM, Wagner BD, Robertson CE, et al."
+  journal: "Microbiome"
+  doi: "10.1186/s40168-020-00958-y"
   file: /assets/docs/ENZD.pdf
-- title: 'tidyMicro: a pipeline for microbiome data analysis and visualization using the tidyverse in R'
+
+- title: "tidyMicro: a pipeline for microbiome data analysis and visualization using the tidyverse in R"
   type: Publication
   year: 2021
+  authors: "Carpenter CM, Frank DN, Williamson K, et al."
+  journal: "BMC Bioinformatics"
+  doi: "10.1186/s12859-021-03967-2"
   file: /assets/docs/Carpenter_tidyMicro_BMCBioinformatics.pdf
-- title: Changes in Airway Microbiome and Inflammation with Ivacaftor Treatment in Patients with Cystic Fibrosis
-    and the G551D Mutation
+
+- title: "Changes in Airway Microbiome and Inflammation with Ivacaftor Treatment in Patients with Cystic Fibrosis and the G551D Mutation"
   type: Publication
   year: 2020
+  authors: "Harris JK, Wagner BD, Zemanick ET, et al."
+  journal: "Annals of the American Thoracic Society"
+  doi: "10.1513/AnnalsATS.201907-493OC"
   file: /assets/docs/harris-et-al-2020.pdf
-- title: On the Use of Diversity Measures in Longitudinal Sequencing Studies of Microbial Communities
+
+- title: "On the Use of Diversity Measures in Longitudinal Sequencing Studies of Microbial Communities"
   type: Publication
   year: 2018
+  authors: "Wagner BD, Grunwald GK, Zerbe GO, et al."
+  journal: "Frontiers in Microbiology"
+  doi: "10.3389/fmicb.2018.01037"
   file: /assets/docs/Wagner-2018-On-the-use-of-diversity-measures-in.pdf
-- title: Impact of enzymatic digestion on bacterial community composition in CF airway samples
+
+- title: "Impact of enzymatic digestion on bacterial community composition in CF airway samples"
   type: Publication
   year: 2017
-  file: /assets/docs/peerj-3362 (1).pdf
+  authors: "Williamson KM, Wagner BD, Robertson CE, et al."
+  journal: "PeerJ"
+  doi: "10.7717/peerj.3362"
+  file: /assets/docs/peerj-3362.pdf
