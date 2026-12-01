@@ -61,3 +61,50 @@ Link to a dedicated GitHub repository, Zenodo, or an appropriate public data rep
 - The current catalog includes the 12 PDFs actually present in the supplied archive. Missing SOP and white-paper placeholder links have intentionally been omitted.
 - `_config.yml` assumes repository name `Microbiome-NRC` and owner `wagnerbd`. Update `url` and `baseurl` if these change.
 - Existing filenames are preserved to avoid disrupting uploaded files. New PDFs should use clean filenames.
+
+## Preview the site locally (Windows)
+
+You can preview changes on your own computer before pushing them to GitHub. These steps use VS Code and its built-in terminal (PowerShell on Windows), but can be applied to any windows code editor. You only need to do the one-time setup once.
+
+### One-time setup
+
+1. **Install Ruby.** Download **Ruby+Devkit 3.3.x (x64)** from [rubyinstaller.org/downloads](https://rubyinstaller.org/downloads/). Version 3.3 is recommended; 3.4 and 4.0 are currently not compatible GitHub Pages. Install with the default options, and let `ridk install` run at the end (press **Enter** to accept the default choice).
+2. **Restart Code Editor** completely so the terminal resets and can find Ruby.
+3. **Check the install.** Open a terminal in VS Code (**View → Terminal**) and run:
+   ```
+   ruby -v
+   bundle -v
+   ```
+   Both should print a version number.
+4. **Clone the repository** and open it in your editor of choice:
+   ```
+   git clone https://github.com/wagnerbd/Microbiome-NRC.git
+   ```
+   Then use **File → Open Folder** and select the `Microbiome-NRC` folder.
+5. **Install Jekyll and its dependencies.** In the VS Code terminal, run:
+   ```
+   bundle install
+   ```
+   This takes a few minutes the first time. It is finished when you see `Bundle complete!`.
+
+### Every time you work on the site
+
+1. Create a branch for your changes (replace `my-change` with a short description):
+   ```
+   git checkout -b my-change
+   ```
+2. Start the preview server:
+   ```
+   bundle exec jekyll serve --livereload
+   ```
+3. Open **http://localhost:4000/Microbiome-NRC/** in your browser 
+4. Edit files in VS Code. Each time you save, the site rebuilds and the browser refreshes automatically.
+5. When you're done, stop the server by clicking in the terminal and pressing **Ctrl+C**.
+6. Commit and push your branch, then open a pull request on GitHub:
+   ```
+   git add .
+   git commit -m "Describe your change"
+   git push -u origin my-change
+   ```
+
+Note: changes to `_config.yml` are only read when the server starts. After editing it, stop the server with **Ctrl+C** and start it again.

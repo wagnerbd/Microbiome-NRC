@@ -9,3 +9,27 @@
 .resource-card { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 900px) { .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .feature-grid { grid-template-columns: minmax(0, 1fr); } }
+/* Authors, journal, and links on resource cards */
+.resource-card .resource-journal { margin: 0 0 4px; font-size: 14px; font-style: italic; color: #5d7280; }
+.resource-card .resource-authors { margin: 0 0 18px; font-size: 14px; color: #33495a; }
+.resource-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.resource-links .resource-link { margin-top: 0; }
+
+/* Whole card links to the PDF */
+.resource-card { position: relative; transition: border-color .15s, box-shadow .15s; }
+.resource-card:hover { border-color: #9fcfd6; box-shadow: 0 10px 28px rgba(20,56,74,.1); }
+.card-link { color: inherit; text-decoration: none; }
+.card-link::after { content: ""; position: absolute; inset: 0; border-radius: 15px; }
+.resource-card:hover .card-link { color: #126a77; }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 3px solid #f2ad4e; outline-offset: 3px; }
+.resource-links { position: relative; z-index: 1; }
+
+/* Resource type tabs */
+.library-controls { grid-template-columns: 1fr; gap: 22px; }
+.type-tabs { display: flex; gap: 4px; border-bottom: 1px solid #d5e2e7; overflow-x: auto; }
+.type-tab { font: inherit; font-size: 15px; font-weight: 700; color: #4a6273; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 12px 14px; cursor: pointer; white-space: nowrap; }
+.type-tab:hover { color: #126a77; }
+.type-tab[aria-pressed="true"] { color: #087987; border-bottom-color: #087987; }
+.type-tab:focus-visible { outline: 3px solid #f2ad4e; outline-offset: -3px; }
+.tab-count { display: inline-block; min-width: 24px; margin-left: 6px; padding: 1px 7px; border-radius: 100px; background: #e2f4f1; color: #116878; font-size: 12px; text-align: center; }
