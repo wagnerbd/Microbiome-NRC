@@ -61,11 +61,11 @@ Every card in the resource library comes from an entry in `_data/resources.yml`.
 | `file` | One of `file` or `url` | Path to a PDF in this repository, starting with `/assets/docs/`. Clicking the card opens it. |
 | `url` | One of `file` or `url` | A link to an outside page, used when there is no PDF to host. Clicking the card opens it. |
 
-Keep the two-space indentation shown in the example. YAML uses indentation to tell where each entry starts and ends, so a misaligned line can stop the whole resource list from loading.
+Keep the two space indentation shown in the example. YAML uses indentation to tell where each entry starts and ends, so a misaligned line can stop the whole resource list from loading.
 
 ### Link to a publication instead of hosting the PDF
 
-Only host a PDF when the publisher's license allows it, which is generally the case for open-access (CC BY) articles. Otherwise, leave out `file` and link to the publisher's page instead:
+Only host a PDF when the publisher's license allows it, which is generally the case for open access articles. Otherwise, leave out `file` and link to the publisher's page instead:
 
 ```yaml
 - title: "Example publication title"
@@ -83,7 +83,7 @@ Use `type: SOP` or `type: White paper` and include a `description` with the vers
 
 ### Add public code or data
 
-Use `type: Code & data` and a `url:` pointing to a dedicated GitHub repository, Zenodo record, or other appropriate public data repository. That repository should include a README, license, citation instructions, software requirements, a data dictionary, and version or release information. Confirm all shared datasets are de-identified and approved for public distribution.
+Use `type: Code & data` and a `url:` pointing to a dedicated GitHub repository, or other appropriate public data repository. That repository should include a README, license, citation instructions, software requirements, a data dictionary, and version or release information. Confirm all shared datasets are anonymized and approved for public distribution.
 
 ## Preview the site locally
 

@@ -36,13 +36,20 @@
 
 /* A different color for each resource type */
 .resource-card[data-type="Publication"] .tag,
-.type-tab[data-type="Publication"] .tab-count { background: #e7f3e4; color: #2e6a34; }
+.type-tab[data-type="Publication"] .tab-count,
+.feature[data-type="Publication"] .feature-icon { background: #e7f3e4; color: #2e6a34; }
 
 .resource-card[data-type="SOP"] .tag,
-.type-tab[data-type="SOP"] .tab-count { background: #fdf0d9; color: #8a5a00; }
+.type-tab[data-type="SOP"] .tab-count,
+.feature[data-type="SOP"] .feature-icon { background: #fdf0d9; color: #8a5a00; }
 
 .resource-card[data-type="White paper"] .tag,
-.type-tab[data-type="White paper"] .tab-count { background: #efe9fb; color: #5b3fa0; }
+.type-tab[data-type="White paper"] .tab-count,
+.feature[data-type="White paper"] .feature-icon { background: #efe9fb; color: #5b3fa0; }
 
 .resource-card[data-type="Code & data"] .tag,
-.type-tab[data-type="Code & data"] .tab-count { background: #e6eefb; color: #2f5aa8; }
+.type-tab[data-type="Code & data"] .tab-count,
+.feature[data-type="Code & data"] .feature-icon { background: #e6eefb; color: #2f5aa8; }
+
+/* Note under "Find what you need" on the home page */
+.section-heading .section-note { max-width: 640px; margin: 4px 0 0; color: #607584; }
